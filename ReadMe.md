@@ -14,14 +14,6 @@
       <a href="https://linkedin.com">
         <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/LinkedIn_2021.svg" alt="LinkedIn" height="28" />
       </a>
-      &nbsp;&nbsp;&nbsp;
-    </>
-      </a>
-      &nbsp;&nbsp;&nbsp;
-    
-      </a>
-      
-      </a>
     </td>
     <td width="35%" valign="middle" align="center">
       <img src="https://www.svgrepo.com/show/376318/flutter.svg" alt="Flutter" width="130" />
