@@ -15,8 +15,8 @@
         <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/LinkedIn_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="LinkedIn" <td width="12%" valign="top"> 
       </a>
         <a href="https://buymeacoffee.com">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKfdEGObLEVwTyyw7sEKyuIh9ll3dlspIvkObbelnvfQ&s" /> < alt="Buy Me A Coffee"/> <td width="12%" valign="top"> 
-      </a>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKfdEGObLEVwTyyw7sEKyuIh9ll3dlspIvkObbelnvfQ&s" /> < alt="Buy Me A Coffee"/> <td width="5%" valign="top"> 
+   
     </td>
     <td width="38%" valign="middle" align="center">
       <img src="https://www.svgrepo.com/show/376318/flutter.svg" alt="Top Languages Flutter" />
