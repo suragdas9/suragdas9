@@ -12,10 +12,10 @@
       </p>
       <br/>
       <a href="https://linkedin.com">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/LinkedIn_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="LinkedIn" <td width="12%" valign="top"> />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/LinkedIn_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="LinkedIn" <td width="12%" valign="top"> 
       </a>
       <a href="mailto:suragdas92@gmail.com">
-        <img src="https://shields.io" alt="Email" />
+        <button type="button">Email Me</button>" alt="Email" />
       </a>
       <a href="https://instagram.com">
         <img src="https://shields.io" alt="Instagram" />
