@@ -1,7 +1,7 @@
 <!-- ==================== TOP HERO: SPLIT DOSSIER ==================== -->
 <table>
   <tr>
-    <td width="62%" valign="top">
+    <td width="65%" valign="top">
       <h2>Surag Das <code>@suragdas9</code></h2>
       <p><b>Founder-Minded Builder &nbsp;•&nbsp; App & Backend Developer &nbsp;•&nbsp; India 🇮🇳</b></p>
       <p>
@@ -12,16 +12,23 @@
       </p>
       <br/>
       <a href="https://linkedin.com">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/LinkedIn_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="LinkedIn" <td width="12%" valign="top"> 
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/LinkedIn_2021.svg" alt="LinkedIn" height="28" />
       </a>
-        <a href="https://buymeacoffee.com">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKfdEGObLEVwTyyw7sEKyuIh9ll3dlspIvkObbelnvfQ&s" <td width="12%" valign="top"> 
-       
-        </a>
-   
+      &nbsp;&nbsp;&nbsp;
+      <a href="https://instagram.com">
+        <img src="https://shields.io" alt="Instagram" height="28" />
+      </a>
+      &nbsp;&nbsp;&nbsp;
+      <a href="mailto:suragdas92@gmail.com">
+        <img src="https://shields.io" alt="Email" height="28" />
+      </a>
+      &nbsp;&nbsp;&nbsp;
+      <a href="https://buymeacoffee.com">
+        <img src="https://buymeacoffee.com" alt="Buy Me A Coffee" height="28" />
+      </a>
     </td>
-    <td width="38%" valign="middle" align="center">
-      <img src="https://www.svgrepo.com/show/376318/flutter.svg" alt="Top Languages Flutter" />
+    <td width="35%" valign="middle" align="center">
+      <img src="https://www.svgrepo.com/show/376318/flutter.svg" alt="Flutter" width="130" />
     </td>
   </tr>
 </table>
