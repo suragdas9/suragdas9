@@ -25,7 +25,7 @@
       </a>
     </td>
     <td width="38%" valign="middle" align="center">
-      <img src="https://shion.dev" alt="Top Languages Donut" />
+      <img src="https://www.svgrepo.com/show/376318/flutter.svg" alt="Top Languages Flutter" />
     </td>
   </tr>
 </table>
