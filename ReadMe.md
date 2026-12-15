@@ -1,85 +1,68 @@
-<!-- ==================== HERO HEADER ==================== -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" alt="Surag Das Header" />
-</div>
-
-<!-- ==================== ANIMATED SUBTITLE ==================== -->
-<div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<!-- ==================== EXECUTIVE CONNECT BAR ==================== -->
-<div align="center">
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="mailto:suragdas92@gmail.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
-  <a href="https://instagram.com">
-    <img src="https://shields.io" alt="Instagram" />
-  </a>
-  <a href="https://buymeacoffee.com">
-    <img src="https://shields.io" alt="Buy Me A Coffee" />
-  </a>
-</div>
-
-<br/>
-
-<!-- ==================== 01. ARCHITECTURE & VISION ==================== -->
-### `01` &nbsp; Architecture & Vision
-
+<!-- ==================== TOP HERO: SPLIT DOSSIER ==================== -->
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🖥️ Toda OS</h4>
-      <p>Designing and engineering a next-generation operating system experience centered on speed, minimalism, and intuitive workflows.</p>
+    <td width="62%" valign="top">
+      <h2>Surag Das <code>@suragdas9</code></h2>
+      <p><b>Founder-Minded Builder &nbsp;•&nbsp; App & Backend Developer &nbsp;•&nbsp; India 🇮🇳</b></p>
+      <p>
+        I build fast, privacy-respecting software from the ground up. Currently architecting <b>Toda OS</b> and a <b>privacy-first social networking platform</b> while mastering <b>Advanced Dart</b> and <b>Backend Architecture</b>.
+      </p>
+      <p>
+        <i>"Making Something Real For My Country."</i>
+      </p>
+      <br/>
+      <a href="https://linkedin.com">
+        <img src="https://shields.io" alt="LinkedIn" />
+      </a>
+      <a href="mailto:suragdas92@gmail.com">
+        <img src="https://shields.io" alt="Email" />
+      </a>
+      <a href="https://instagram.com">
+        <img src="https://shields.io" alt="Instagram" />
+      </a>
+      <a href="https://buymeacoffee.com">
+        <img src="https://shields.io" alt="Buy Me A Coffee" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h4>🔐 Privacy-First Social Platform</h4>
-      <p>Architecting secure, low-overhead social networking infrastructure built around user data ownership and privacy by default.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⚙️ Engineering Focus</h4>
-      <p>Deepening expertise in <b>Dart</b>, distributed <b>Backend Architecture</b>, and scalable cross-platform application design.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🇮🇳 Core Mission</h4>
-      <p>Driven by one clear goal: <b>Making Something Real For My Country</b>—turning bold ideas into production-grade software.</p>
+    <td width="38%" valign="middle" align="center">
+      <img src="https://shion.dev" alt="Top Languages Donut" />
     </td>
   </tr>
 </table>
 
-<br/>
+---
 
-<!-- ==================== 02. TECH STACK MATRIX ==================== -->
-### `02` &nbsp; Tech Stack & Infrastructure
+<!-- ==================== ACTIVE BUILDS (INTERACTIVE EXPANDABLES) ==================== -->
+### `//` Active Builds & Focus
 
-| Layer | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | ![JavaScript](https://shields.io) ![TypeScript](https://shields.io) ![HTML5](https://shields.io) |
-| **Cross-Platform & UI** | ![Flutter](https://shields.io) ![React Native](https://shields.io) ![Vite](https://shields.io) |
-| **Backend & Ops** | ![Supabase](https://shields.io) ![Nginx](https://shields.io) |
-| **Hardware & Design** | ![Arduino](https://shields.io) ![Canva](https://shields.io) |
+<details open>
+  <summary><b>🖥️ Toda OS</b> — <i>Next-Generation Operating System Experience</i></summary>
+  <blockquote>
+    Designing a clean, high-performance OS environment focused on speed, simplicity, and modern user workflows.
+  </blockquote>
+</details>
 
-<br/>
+<details open>
+  <summary><b>🔐 Privacy-First Social Platform</b> — <i>User-Owned Networking Infrastructure</i></summary>
+  <blockquote>
+    Engineering a lightweight, privacy-centric social platform built for scalability, low overhead, and data security.
+  </blockquote>
+</details>
 
-<!-- ==================== 03. GITHUB TELEMETRY ==================== -->
-### `03` &nbsp; GitHub Telemetry
+<details>
+  <summary><b>🧠 Current R&D</b> — <i>Advanced Dart & Backend Architecture</i></summary>
+  <blockquote>
+    Deepening systems knowledge in cross-platform client performance, API design, and resilient server infrastructure.
+  </blockquote>
+</details>
 
-<div align="center">
-  <img height="180" src="https://shion.dev" alt="Surag Das GitHub Stats" />
-  <img height="180" src="https://shion.dev" alt="Top Languages" />
-</div>
+---
 
-<br/>
+<!-- ==================== CORE TOOLCHAIN ==================== -->
+### `//` Toolchain
 
-<!-- ==================== FOOTER WAVE ==================== -->
-<div align="center">
-  <p><sub>Crafted with intent by <b>Surag Das</b> • Open to collaborations & ambitious engineering</sub></p>
-  <img src="https://vercel.app" width="100%" alt="Footer Wave" />
-</div>
+```text
+LANGUAGES   ──▶  JavaScript  •  TypeScript  •  HTML5
+CLIENT      ──▶  Flutter     •  React Native •  Vite
+BACKEND/OPS ──▶  Supabase    •  Nginx
+HARDWARE/UI ──▶  Arduino     •  Canva
