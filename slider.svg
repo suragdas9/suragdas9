@@ -1,0 +1,73 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://w3.org">
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="900" height="220" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Dark Card Background -->
+    <rect width="900" height="220" fill="#0D1117" />
+
+    <!-- Sliding Track (4 slides x 900px = 3600px, shifts every 3s) -->
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="0 0; 0 0; -900 0; -900 0; -1800 0; -1800 0; -2700 0; -2700 0; 0 0"
+        keyTimes="0; 0.22; 0.25; 0.47; 0.50; 0.72; 0.75; 0.97; 1"
+        dur="12s"
+        repeatCount="indefinite"
+      />
+
+      <!-- SLIDE 1 -->
+      <g transform="translate(0, 0)">
+        <rect x="40" y="32" width="130" height="26" rx="4" fill="#0284C7" />
+        <text x="54" y="50" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700">01 • TODA OS</text>
+        <text x="40" y="102" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="700">🖥️ Next-Gen OS Experience</text>
+        <text x="40" y="142" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18">Designing and engineering a fast, minimalist operating system built for modern workflows.</text>
+      </g>
+
+      <!-- SLIDE 2 -->
+      <g transform="translate(900, 0)">
+        <rect x="40" y="32" width="175" height="26" rx="4" fill="#10B981" />
+        <text x="54" y="50" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700">02 • PRIVACY SOCIAL</text>
+        <text x="40" y="102" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="700">🔐 Privacy-First Networking</text>
+        <text x="40" y="142" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18">Architecting secure, low-overhead social infrastructure centered on user data ownership.</text>
+      </g>
+
+      <!-- SLIDE 3 -->
+      <g transform="translate(1800, 0)">
+        <rect x="40" y="32" width="165" height="26" rx="4" fill="#6366F1" />
+        <text x="54" y="50" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700">03 • ARCHITECTURE</text>
+        <text x="40" y="102" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="700">🧠 Dart &amp; Backend Systems</text>
+        <text x="40" y="142" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18">Mastering Advanced Dart, distributed APIs, and scalable server architecture.</text>
+      </g>
+
+      <!-- SLIDE 4 -->
+      <g transform="translate(2700, 0)">
+        <rect x="40" y="32" width="140" height="26" rx="4" fill="#EA580C" />
+        <text x="54" y="50" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700">04 • MISSION 🇮🇳</text>
+        <text x="40" y="102" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="700">🇮🇳 Building For My Country</text>
+        <text x="40" y="142" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18">Turning bold ideas into real, production-grade software that makes an impact.</text>
+      </g>
+    </g>
+
+    <!-- Bottom Progress Dots (Syncs every 3s) -->
+    <circle cx="420" cy="192" r="5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;1;0.25;0.25;0.25;0.25;0.25;0.25;1" keyTimes="0;0.22;0.25;0.47;0.50;0.72;0.75;0.97;1" dur="12s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="440" cy="192" r="5" fill="#38BDF8" opacity="0.25">
+      <animate attributeName="opacity" values="0.25;0.25;1;1;0.25;0.25;0.25;0.25;0.25" keyTimes="0;0.22;0.25;0.47;0.50;0.72;0.75;0.97;1" dur="12s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="460" cy="192" r="5" fill="#38BDF8" opacity="0.25">
+      <animate attributeName="opacity" values="0.25;0.25;0.25;0.25;1;1;0.25;0.25;0.25" keyTimes="0;0.22;0.25;0.47;0.50;0.72;0.75;0.97;1" dur="12s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="480" cy="192" r="5" fill="#38BDF8" opacity="0.25">
+      <animate attributeName="opacity" values="0.25;0.25;0.25;0.25;0.25;0.25;1;1;0.25" keyTimes="0;0.22;0.25;0.47;0.50;0.72;0.75;0.97;1" dur="12s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Outer Border -->
+    <rect x="0.5" y="0.5" width="899" height="219" rx="11.5" stroke="#30363D" />
+  </g>
+</svg>
