@@ -15,16 +15,12 @@
         <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/LinkedIn_2021.svg" alt="LinkedIn" height="28" />
       </a>
       &nbsp;&nbsp;&nbsp;
-      <a href="https://instagram.com">
-        <img src="https://shields.io" alt="Instagram" height="28" />
+      />
       </a>
       &nbsp;&nbsp;&nbsp;
-      <a href="mailto:suragdas92@gmail.com">
-        <img src="https://shields.io" alt="Email" height="28" />
+      />
       </a>
-      &nbsp;&nbsp;&nbsp;
-      <a href="https://buymeacoffee.com">
-        <img src="https://buymeacoffee.com" alt="Buy Me A Coffee" height="28" />
+       />
       </a>
     </td>
     <td width="35%" valign="middle" align="center">
