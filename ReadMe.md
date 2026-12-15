@@ -49,15 +49,6 @@
 
 ---
 
-<!-- ==================== CORE TOOLCHAIN ==================== -->
-### `//` Toolchain
-
-```text
-LANGUAGES   ──▶  JavaScript  •  TypeScript  •  HTML5
-CLIENT      ──▶  Flutter     •  React Native •  Vite
-BACKEND/OPS ──▶  Supabase    •  Nginx
-HARDWARE/UI ──▶  Arduino     •  Canva
-
 <!-- ==================== HORIZONTAL CARD SLIDER ==================== -->
 ### `//` Project & Vision Slider *(Scroll sideways →)*
 
@@ -85,3 +76,14 @@ HARDWARE/UI ──▶  Arduino     •  Canva
     </td>
   </tr>
 </table>
+
+
+<!-- ==================== CORE TOOLCHAIN ==================== -->
+### `//` Toolchain
+
+```text
+LANGUAGES   ──▶  JavaScript  •  TypeScript  •  HTML5
+CLIENT      ──▶  Flutter     •  React Native •  Vite
+BACKEND/OPS ──▶  Supabase    •  Nginx
+HARDWARE/UI ──▶  Arduino     •  Canva
+
