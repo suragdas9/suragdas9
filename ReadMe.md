@@ -16,6 +16,8 @@
       </a>
         <a href="https://buymeacoffee.com">
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKfdEGObLEVwTyyw7sEKyuIh9ll3dlspIvkObbelnvfQ&s" /> < alt="Buy Me A Coffee"/> <td width="5%" valign="top"> 
+        </td>
+        </a>
    
     </td>
     <td width="38%" valign="middle" align="center">
