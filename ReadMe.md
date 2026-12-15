@@ -49,6 +49,14 @@
 
 ---
 
+<!-- ==================== AUTO-SLIDING CAROUSEL ==================== -->
+<h3><code>//</code> Project &amp; Vision Slider</h3>
+
+<div align="center">
+  <img src="./slider.svg" width="100%" alt="Project & Vision Auto-Slider" />
+</div>
+
+
 <!-- ==================== HORIZONTAL CARD SLIDER ==================== -->
 ### `//` Project & Vision Slider *(Scroll sideways →)*
 
