@@ -15,8 +15,8 @@
         <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/LinkedIn_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="LinkedIn" <td width="12%" valign="top"> 
       </a>
         <a href="https://buymeacoffee.com">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKfdEGObLEVwTyyw7sEKyuIh9ll3dlspIvkObbelnvfQ&s" <td width="5%" valign="top"> 
-        </td>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKfdEGObLEVwTyyw7sEKyuIh9ll3dlspIvkObbelnvfQ&s" <td width="12%" valign="top"> 
+       
         </a>
    
     </td>
