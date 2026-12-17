@@ -51,35 +51,6 @@
 
 
 
-<!-- ==================== HORIZONTAL CARD SLIDER ==================== -->
-### `//` Project & Vision Slider *(Scroll sideways →)*
-
-<table>
-  <tr>
-    <td width="320" valign="top">
-      <img src="https://shields.io" alt="Slide 1" />
-      <h4>🖥️ Next-Gen OS Experience</h4>
-      <p>Designing and engineering a fast, minimalist operating system built for modern workflows.</p>
-    </td>
-    <td width="320" valign="top">
-      <img src="https://shields.io" alt="Slide 2" />
-      <h4>🔐 Privacy-First Networking</h4>
-      <p>Architecting secure, low-overhead social infrastructure centered on user data ownership.</p>
-    </td>
-    <td width="320" valign="top">
-      <img src="https://shields.io" alt="Slide 3" />
-      <h4>🧠 Dart &amp; Backend Systems</h4>
-      <p>Mastering Advanced Dart, distributed APIs, and scalable server architecture.</p>
-    </td>
-    <td width="320" valign="top">
-      <img src="https://shields.io" alt="Slide 4" />
-      <h4>🇮🇳 Building For My Country</h4>
-      <p>Turning bold ideas into real, production-grade software that makes an impact.</p>
-    </td>
-  </tr>
-</table>
-
-
 <!-- ==================== CORE TOOLCHAIN ==================== -->
 ### `//` Toolchain
 
